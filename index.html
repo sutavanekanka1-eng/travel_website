@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TravelBook – Explore the World</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav>
+    <div class="logo">✈ TravelBook</div>
+    <ul>
+      <li>Home</li>
+      <li>Destinations</li>
+      <li>Packages</li>
+      <li class="login-btn" onclick="openLogin()">Login</li>
+      <li class="register-btn" onclick="openRegister()">Register</li>
+    </ul>
+  </nav>
+
+  <div class="hero">
+    <h1>Explore the World with Us</h1>
+    <p>Best destinations & travel packages at unbeatable prices</p>
+    <button onclick="openLogin()">Book Your Trip</button>
+  </div>
+
+  <section>
+    <h2>Popular Destinations</h2>
+    <div class="grid">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34">
+        <div class="card-content">
+          <h3>Paris</h3>
+          <p>The city of love and lights.</p>
+          <button>View</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1526772662000-3f88f10405ff">
+        <div class="card-content">
+          <h3>Maldives</h3>
+          <p>Luxury beaches & blue waters.</p>
+          <button>View</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1548013146-72479768bada">
+        <div class="card-content">
+          <h3>Dubai</h3>
+          <p>Modern city with iconic skyline.</p>
+          <button>View</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Travel Packages</h2>
+    <div class="grid">
+      <div class="card">
+        <div class="card-content">
+          <h3>Europe Tour</h3>
+          <p>7 Days – Paris, Rome, Amsterdam</p>
+          <button>$1,999</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-content">
+          <h3>Tropical Escape</h3>
+          <p>5 Days – Maldives</p>
+          <button>$1,299</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-content">
+          <h3>Luxury Dubai</h3>
+          <p>4 Days – Dubai City Tour</p>
+          <button>$999</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="modal" id="loginModal">
+    <div class="modal-content">
+      <h3>Login</h3>
+      <input type="email" id="loginEmail" placeholder="admin@travel.com">
+      <input type="password" id="loginPassword" placeholder="123456">
+      <button onclick="login()">Login</button>
+      <p class="switch" onclick="switchToRegister()">New user? Register</p>
+      <div class="error" id="loginError">Invalid credentials</div>
+    </div>
+  </div>
+
+  <div class="modal" id="registerModal">
+    <div class="modal-content">
+      <h3>Register</h3>
+      <input type="text" id="regName" placeholder="Full Name">
+      <input type="email" id="regEmail" placeholder="Email">
+      <input type="password" id="regPassword" placeholder="Password">
+      <button onclick="register()">Create Account</button>
+      <p class="switch" onclick="switchToLogin()">Already have an account?</p>
+      <div class="success" id="registerSuccess">Registered successfully!</div>
+    </div>
+  </div>
+
+  <footer>© 2026 TravelBook. All rights reserved.</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
